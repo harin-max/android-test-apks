@@ -7,7 +7,7 @@
 
 | 앱 | 버전 | 크기 | 패키지 |
 |---|---|---|---|
-| K-Sound Keyboard | 1.0 | 3.4 MB | com.symbiointeractive.ksoundkeyboard |
+| K-Sound Keyboard | 1.0 | 3.5 MB | com.symbiointeractive.ksoundkeyboard |
 | Ocean Cat Bakery | 1.0.0 | 17.3 MB | com.symbiointeractive.oceancatbakery |
 | Lucky Merge Defense | 1.0.0 | 17.3 MB | com.symbiointeractive.luckymergedefense |
 | Spin & Blade | 1.0.0 | 16.3 MB | com.symbiointeractive.spinandblade |
